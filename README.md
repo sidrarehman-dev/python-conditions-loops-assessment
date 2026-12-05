@@ -146,6 +146,6 @@ Restock list              : Amoxil, Brufen
 All test cases passed.
 
 ## 7. Author Details
-- **Name:** <Your Full Name>
-- **Git UserName:** <your-github-username>
-- **Email:** <your-email@example.com>
+- **Name:** Sidra Rehman
+- **Git UserName:** Sidrarehman-dev
+- **Email:** sidrarehman.dev@gmail.com
